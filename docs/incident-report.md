@@ -29,4 +29,4 @@ I had experienced problems during the project work when Docker Desktop set itsel
 ## Improvement, measured
 
 I added ALERT_EMAIL as a Github repository secret and made it available to the existing deployment step in the workflow. The pipeline run unsuccesfully before the change (Commit
-53006e0) and successfully after (Commit 3f442b5).
+53006e0) throwing error BCP427 and successfully after (Commit 3f442b5) without error BCP427.
