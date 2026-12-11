@@ -21,7 +21,8 @@ Go to Azure > Container Apps > ca-waypoint-petra > Monitoring > Log stream > sel
 
 ## Last tested
 
-Nov 17: deployed with the steps above, and it worked.
+Nov 17: I deployed with the steps above, the pipeline run successfuly and showed green. I also tested rollback by redirecting traffic to the previous working revision and checked /health using curl in the terminal.
+Dec 11: I checked the endpoint with /health and it showed status healthy.
 
 ## Evidence
 
